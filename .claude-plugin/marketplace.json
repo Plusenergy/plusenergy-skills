@@ -1,0 +1,12 @@
+{
+  "name": "plusenergy-skills",
+  "description": "Skills internas de Plusenergy para Claude y otras herramientas compatibles con Agent Skills.",
+  "owner": { "name": "Plusenergy" },
+  "plugins": [
+    {
+      "name": "plusenergy",
+      "source": "./",
+      "description": "Skills de Plusenergy: presentaciones con la identidad de marca y, más adelante, otras skills internas."
+    }
+  ]
+}

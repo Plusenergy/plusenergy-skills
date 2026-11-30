@@ -1,0 +1,13 @@
+# ZIP generados por herramientas/empaquetar_skills.py (se publican en Releases)
+dist/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python y Node
+__pycache__/
+*.pyc
+node_modules/
