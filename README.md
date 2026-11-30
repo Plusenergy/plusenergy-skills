@@ -19,7 +19,8 @@ plusenergy-skills/
 │   └── icon.png
 ├── skills/                     ← una carpeta por skill (estándar Agent Skills)
 │   ├── plusenergy-design/
-│   │   └── SKILL.md
+│   │   ├── SKILL.md
+│   │   └── assets/             ← logos, tokens, fuentes y fondos de marca
 │   └── plusenergy-presentaciones/
 │       ├── SKILL.md
 │       ├── assets/             ← fondos, logos, fuentes, tokens

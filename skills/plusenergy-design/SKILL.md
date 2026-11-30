@@ -11,14 +11,14 @@ Los valores marcados **(derivado)** no están en el DS original; se calcularon a
 
 ## 1. Archivos de marca
 
-**Kit de marca Plusenergy**: `https://claude.ai/artifact/DKNfMFojZV2t3R8FGLJoXT`. Descarga con la herramienta Artifact (`action: "read"`, `url` del kit, `paths: [...]`) solo lo que vayas a usar:
+**Archivos de marca** (incluidos en esta skill, dentro de `assets/`; úsalos desde ahí, sin descargar nada):
 
-- `logos/plusenergy-logo.svg` (color), `logos/plusenergy-logo-negativo.svg` (texto blanco + anillo degradado), `logos/plusenergy-logo-blanco.svg`, `logos/plusenergy-logo-navy.svg`, `logos/plusenergy-isotipo.svg`
-- `tokens/plusenergy-tokens.css` (web) y `tokens/plusenergy-tokens.json` (móvil: React Native, Flutter, SwiftUI, Compose)
-- `fuentes/Poppins-*.ttf`, `fuentes/MonaSans-latin.woff2` (para renderizar sin Google Fonts o empaquetar en la app)
-- `fondos/*` (imágenes de fondo de marca; útiles para heros y splash, ver punto 9)
+- `assets/logos/plusenergy-logo.svg` (color), `assets/logos/plusenergy-logo-negativo.svg` (texto blanco + anillo degradado), `assets/logos/plusenergy-logo-blanco.svg`, `assets/logos/plusenergy-logo-navy.svg`, `assets/logos/plusenergy-isotipo.svg`
+- `assets/tokens/plusenergy-tokens.css` (web) y `assets/tokens/plusenergy-tokens.json` (móvil: React Native, Flutter, SwiftUI, Compose)
+- `assets/fuentes/Poppins-*.ttf`, `assets/fuentes/MonaSans-latin.woff2` (para renderizar sin Google Fonts o empaquetar en la app)
+- `assets/fondos/*` (imágenes de fondo de marca; útiles para heros y splash, ver punto 9)
 
-Si no hay acceso al kit, pide el logo al usuario. Nunca redibujes el logo con texto o formas.
+Nunca redibujes el logo con texto o formas.
 
 ## 2. Marca, tono y voz
 
@@ -51,7 +51,7 @@ Formato es-ES: `1.240 kWh` (punto de miles), `8,2 %` (coma decimal, espacio ante
 
 ## 4. Tokens
 
-Copia este bloque tal cual (es el contenido de `tokens/plusenergy-tokens.css`):
+Copia este bloque tal cual (es el contenido de `assets/tokens/plusenergy-tokens.css`):
 
 ```css
 :root {
@@ -89,7 +89,7 @@ Copia este bloque tal cual (es el contenido de `tokens/plusenergy-tokens.css`):
 }
 ```
 
-Para móvil, los mismos valores están en `tokens/plusenergy-tokens.json` (colores en hex, tamaños en px/pt/dp sin unidad). Mapea `n-900` a texto primario, `n-500` a secundario, `n-50` a fondo de pantalla y `primary` al color de acento/tint de la plataforma.
+Para móvil, los mismos valores están en `assets/tokens/plusenergy-tokens.json` (colores en hex, tamaños en px/pt/dp sin unidad). Mapea `n-900` a texto primario, `n-500` a secundario, `n-50` a fondo de pantalla y `primary` al color de acento/tint de la plataforma.
 
 ## 5. Color: cómo se usa
 
@@ -121,7 +121,7 @@ Para móvil, los mismos valores están en `tokens/plusenergy-tokens.json` (color
 
 **Poppins** es la principal (UI, cuerpo, etiquetas, botones, cifras de tarjeta). **Mona Sans** es la secundaria, para display y titulares.
 
-Web: `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&family=Poppins:wght@400;500;600;700;800&display=swap">`. En apps, empaqueta los archivos de `fuentes/` del kit.
+Web: `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&family=Poppins:wght@400;500;600;700;800&display=swap">`. En apps, empaqueta los archivos de `assets/fuentes/`.
 
 | Estilo | Familia | Web | Móvil | Peso | Notas |
 |---|---|---|---|---|---|
@@ -190,7 +190,7 @@ Inputs en móvil web a 16 px como mínimo (evita el zoom automático de iOS). Te
 
 ## 9. Patrones
 
-**Hero de landing**: fondo `--pe-gradient-hero` o una imagen de fondo de marca (`fondos/bkg_4.png`, `bkg_6.png`, `bkg_3.png` con texto a la izquierda) con `background-size: cover`; logo negativo; titular Mona Sans 800 en blanco, máx. 2–3 líneas; entradilla 16–18 px blanco al 80 %; CTA primario + secundario blanco. Alto según el contenido, no `100vh`. Etiquetas tipo píldora con borde cyan al 35 % y texto `#92FFFC` para claims ("La nueva era de la energía").
+**Hero de landing**: fondo `--pe-gradient-hero` o una imagen de fondo de marca (`assets/fondos/bkg_4.png`, `bkg_6.png`, `bkg_3.png` con texto a la izquierda) con `background-size: cover`; logo negativo; titular Mona Sans 800 en blanco, máx. 2–3 líneas; entradilla 16–18 px blanco al 80 %; CTA primario + secundario blanco. Alto según el contenido, no `100vh`. Etiquetas tipo píldora con borde cyan al 35 % y texto `#92FFFC` para claims ("La nueva era de la energía").
 
 **Secciones**: alterna fondo `#F5F7FB` y `#FFFFFF`; título de sección Mona Sans 24–32/700; entradilla `#4F5F78` máx. 600 px.
 
