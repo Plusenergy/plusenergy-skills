@@ -7,6 +7,7 @@ Skills internas de Plusenergy en formato **Agent Skills**, el estándar abierto 
 | Skill | Para qué sirve |
 |---|---|
 | [`plusenergy-presentaciones`](skills/plusenergy-presentaciones/SKILL.md) | Presentaciones con la identidad de marca: fondos, logo, tipografía, colores y layouts 16:9. Salida en PowerPoint, PDF/HTML, Google Slides o el tipo Slides de Claude, y creación de fondos nuevos. |
+| [`plusenergy-design`](skills/plusenergy-design/SKILL.md) | Identidad de marca para web y móvil: tokens, logo, tipografía, componentes, patrones de app y accesibilidad. |
 
 ## Estructura
 
@@ -17,6 +18,8 @@ plusenergy-skills/
 │   ├── plugin.json             ← plugin "plusenergy": carga todo lo que hay en skills/
 │   └── icon.png
 ├── skills/                     ← una carpeta por skill (estándar Agent Skills)
+│   ├── plusenergy-design/
+│   │   └── SKILL.md
 │   └── plusenergy-presentaciones/
 │       ├── SKILL.md
 │       ├── assets/             ← fondos, logos, fuentes, tokens
